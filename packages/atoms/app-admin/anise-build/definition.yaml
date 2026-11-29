@@ -1,5 +1,5 @@
 name: anise-build
-version: 0.46.0
+version: 0.46.0+1
 category: app-admin
 provides:
 - name: luet-build
