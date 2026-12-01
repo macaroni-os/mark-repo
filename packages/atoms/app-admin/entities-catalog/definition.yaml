@@ -1,0 +1,29 @@
+name: entities-catalog
+version: "0.20261130"
+category: app-admin
+conflicts:
+- name: entities-catalog
+  version: <=0.20261111
+  category: macaroni
+provides:
+- name: entities-catalog
+  version: "0.20261130"
+  category: macaroni
+annotations:
+  subsets:
+    rules:
+      devel:
+      - ^/usr/include/
+      portage:
+      - ^/var/db/pkg/
+description: The Macaroni OS entities catalog of GID/UID
+uri:
+- https://github.com/macaroni-os/entities-catalog
+license: GPL-3.0
+labels:
+  DEPEND: app-shells/bash || ( app-misc/jq app-misc/jq-bin ) app-misc/yq3-bin
+  emerge.packages: app-admin/entities-catalog
+  kit: mark-kit
+  original.package.name: app-admin/entities-catalog
+  original.package.slot: "0"
+  original.package.version: "0.20261130"
