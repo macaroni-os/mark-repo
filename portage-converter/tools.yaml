@@ -3,6 +3,10 @@ skipped_resolutions:
     - name: elt-patches
       category: app-portage
 
+    # We force using jq-bin for entities-catalog
+    - name: jq
+      category: app-misc
+
 build_template_file: templates/build-pkg-uses-subsets2.yaml.tmpl
 
 global_annotations:
@@ -27,6 +31,19 @@ artefacts:
         version: '0.9.2'
   packages:
     - app-admin/entities
+
+- tree: packages/atoms/
+  mutations:
+    provides:
+      - category: macaroni
+        name: entities-catalog
+        version: "0.20261130"
+    conflicts:
+      - category: macaroni
+        name: entities-catalog
+        version: '<=0.20261111'
+  packages:
+    - app-admin/entities-catalog
 
 - tree: packages/atoms/
   mutations:
