@@ -1,4 +1,6 @@
 prelude:
+- >-
+  anise rm yq4-bin -y --nodeps
 - |-
   export FEATURES="-sandbox -usersandbox -ipc-sandbox -pid-sandbox -network-sandbox" && \
   export JOBS={{ ( index .Values.labels "jobs" ) | default "3" }} && \
