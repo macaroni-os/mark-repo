@@ -11,8 +11,8 @@ prelude:
   anise subsets enable portage devel &&
   anise upgrade --sync-repos -y &&
   anise i -y --sync-repos repository/mottainai-stable &&
-  anise install -y --sync-repos --force
-  dev-util/pkgs-checker utils/yq system/luet-devkit
+  anise install -y --sync-repos
+  dev-util/pkgs-checker app-misc/yq3-bin app-misc/yq4-bin app-misc/jq-bin system/luet-devkit
   mark-devkit app-admin/anise-portage-converter toolchain/base
   toolchain/meta-geaaru-kit virtual/base
   dev-lang/go git
