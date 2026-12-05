@@ -1,5 +1,5 @@
 name: anise
-version: 0.47.2
+version: 0.47.2+1
 category: app-admin
 conflicts:
 - name: luet-geaaru
