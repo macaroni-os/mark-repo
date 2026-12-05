@@ -1,5 +1,5 @@
 name: entities-catalog
-version: "0.20261130"
+version: "0.20261205"
 category: app-admin
 conflicts:
 - name: entities-catalog
@@ -26,4 +26,4 @@ labels:
   kit: mark-kit
   original.package.name: app-admin/entities-catalog
   original.package.slot: "0"
-  original.package.version: "0.20261130"
+  original.package.version: "0.20261205"
