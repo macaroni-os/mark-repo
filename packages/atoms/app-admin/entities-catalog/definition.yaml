@@ -1,5 +1,5 @@
 name: entities-catalog
-version: "0.20261205"
+version: 0.20261205+1
 category: app-admin
 conflicts:
 - name: entities-catalog
