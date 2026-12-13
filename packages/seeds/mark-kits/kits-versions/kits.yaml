@@ -6,7 +6,7 @@ sources:
     - name: mark-kit
       url: https://github.com/macaroni-os/mark-kit
       branch: mark-xl
-      commit_sha1: 3ef2191c5dd98ee9c626aa2b4df6b274a0fa6624
+      commit_sha1: 08ae1bf18e59c367de938efd993c4c1357cfa8e5
     - name: core-server-kit
       url: https://github.com/macaroni-os/core-server-kit
       branch: mark-xl
