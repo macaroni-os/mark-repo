@@ -2,15 +2,15 @@ sources:
     - name: core-kit
       url: https://github.com/macaroni-os/core-kit
       branch: mark-xl
-      commit_sha1: c118f58e0cf8cfa409d70f74fde1e9af8a3a4c5c
+      commit_sha1: 926d3cc3e5f503b5accd76e952d6ecb5606e01d3
     - name: mark-kit
       url: https://github.com/macaroni-os/mark-kit
       branch: mark-xl
-      commit_sha1: 08ae1bf18e59c367de938efd993c4c1357cfa8e5
+      commit_sha1: ee27e86c693565b081d840ad9b46743814dbfd0a
     - name: core-server-kit
       url: https://github.com/macaroni-os/core-server-kit
       branch: mark-xl
-      commit_sha1: d0de9817849fe426f769c3f70f00011831862da4
+      commit_sha1: 57ff6212015cc73077f80e7e0d1450fe78e602e4
     - name: core-hw-kit
       url: https://github.com/macaroni-os/core-hw-kit
       branch: mark-xl
@@ -18,11 +18,11 @@ sources:
     - name: dev-kit
       url: https://github.com/macaroni-os/dev-kit
       branch: mark-xl
-      commit_sha1: 699669361bb26079aa2cd01b76fdb9fd4e1b9cb5
+      commit_sha1: be484967175b5ef6611c4f8fe7d263c29ca95ec0
     - name: lang-kit
       url: https://github.com/macaroni-os/lang-kit
       branch: mark-xl
-      commit_sha1: 16e948fd8a2880007b22b1d74435a1dfbc3c4034
+      commit_sha1: 8111cc1614ec378735eec298016071566edada59
     - name: editors-kit
       url: https://github.com/macaroni-os/editors-kit
       branch: mark-xl
@@ -46,7 +46,7 @@ sources:
     - name: net-kit
       url: https://github.com/macaroni-os/net-kit
       branch: mark-xl
-      commit_sha1: d88de7e6b44dffc159210a091eaaec639cb90534
+      commit_sha1: 06f149a1df6dd57e5b8557b3948f6f46961b2cb2
     - name: kernel-kit
       url: https://github.com/macaroni-os/kernel-kit
       branch: mark-xl
