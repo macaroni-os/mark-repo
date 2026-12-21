@@ -144,9 +144,21 @@ artefacts:
     - app-admin/macaronictl
 
 - tree: packages/atoms/
+  mutations:
+    provides:
+      - category: app-admin
+        name: ego
+        version: "3.0.0"
+    conflicts:
+      - category: app-admin
+        name: ego
+        version: '<3.0.0'
+  packages:
+    - dev-util/mark-devkit
+
+- tree: packages/atoms/
   packages:
     - dev-util/pkgs-checker
-    - dev-util/mark-devkit
     - dev-util/anise-repo-devkit
     - dev-util/ssh-compose
     - app-emulation/lxd-compose
