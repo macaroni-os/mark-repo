@@ -1,5 +1,5 @@
 name: mark-devkit
-version: 0.38.0
+version: 0.39.3
 category: dev-util
 annotations:
   subsets:
@@ -15,9 +15,10 @@ license: GPL-3
 labels:
   BDEPEND: compress? ( app-arch/upx-bin ) >=dev-lang/go-1.12 app-arch/unzip
   DEPEND: '>=dev-lang/go-1.26.0'
-  IUSE: +compress
+  IUSE: ego-replacer +compress
+  RDEPEND: ego-replacer? ( !app-admin/ego )
   emerge.packages: dev-util/mark-devkit
   kit: mark-kit
   original.package.name: dev-util/mark-devkit
   original.package.slot: "0"
-  original.package.version: 0.38.0
+  original.package.version: 0.39.3
