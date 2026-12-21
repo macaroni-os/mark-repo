@@ -1,6 +1,20 @@
 name: mark-devkit
 version: 0.39.3
 category: dev-util
+use_flags:
+- compress
+- ego-replacer
+conflicts:
+- name: ego
+  version: '>=0'
+  category: app-admin
+- name: ego
+  version: <3.0.0
+  category: app-admin
+provides:
+- name: ego
+  version: 3.0.0
+  category: app-admin
 annotations:
   subsets:
     rules:
@@ -8,7 +22,7 @@ annotations:
       - ^/usr/include/
       portage:
       - ^/var/db/pkg/
-description: Macaroni OS - M.A.R.K. Development Kit
+description: M.A.R.K. Development Kit Knife
 uri:
 - https://github.com/macaroni-os/mark-devkit
 license: GPL-3
