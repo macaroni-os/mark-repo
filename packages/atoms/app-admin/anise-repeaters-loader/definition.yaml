@@ -1,0 +1,21 @@
+name: anise-repeaters-loader
+version: 0.50.0
+category: app-admin
+annotations:
+  subsets:
+    rules:
+      devel:
+      - ^/usr/include/
+      portage:
+      - ^/var/db/pkg/
+description: Macaroni OS Anise Repeaters Loader Tool
+uri:
+- https://github.com/macaroni-os/anise
+license: GPL-3
+labels:
+  DEPEND: dev-lang/go
+  emerge.packages: app-admin/anise-repeaters-loader
+  kit: mark-kit
+  original.package.name: app-admin/anise-repeaters-loader
+  original.package.slot: "0"
+  original.package.version: 0.50.0
