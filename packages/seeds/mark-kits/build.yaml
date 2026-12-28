@@ -3,8 +3,8 @@ env:
 - FEATURES="-sandbox -usersandbox -ipc-sandbox -pid-sandbox -network-sandbox"
 - GIT_HISTORY_ENTRIES=30000
 - JOBS=10
-- LUET_YES=true
-- LUET_NOLOCK=true
+- ANISE_YES=true
+- ANISE_NOLOCK=true
 prelude:
 # NOTE: ego sync die if /tmp/ directory is not present.
 - >-
@@ -17,7 +17,7 @@ prelude:
   toolchain/meta-geaaru-kit virtual/base
   dev-lang/go git
   &&
-  anise install -y app-admin/entities --sync-repos && anise upgrade -y &&
+  anise install -y app-admin/entities --sync-repos &&
   anise repo update &&
   anise migrate-luet &&
   anise cleanup &&
