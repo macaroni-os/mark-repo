@@ -23,6 +23,13 @@ prelude:
   anise cleanup &&
   mv kits-versions / &&
   rm -rf /var/git/meta-repo/ &&
+  cp mark-ego.yml /etc/ &&
+  mark-devkit ego sync -j 4 &&
+  mark-devkit ego profile arch x86-64bit &&
+  mark-devkit ego profile build mark &&
+  mark-devkit ego profile subarch generic_64 &&
+  mark-devkit ego profile flavor core &&
+  mark-devkit ego profile update &&
   mkdir -p /tmp/ && chmod a+rw /tmp &&
   cd /var/git/meta-repo/kits &&
   chown root:root -R /var/git/meta-repo/kits &&
@@ -31,11 +38,6 @@ prelude:
   --to /var/git/meta-repo/kits --deep $GIT_HISTORY_ENTRIES
   --concurrency $JOBS
   --generate-reposcan-files --kit-cache-dir /kit-cache/ &&
-  ego profile arch x86-64bit &&
-  ego profile build mark &&
-  ego profile subarch generic_64 &&
-  ego profile flavor core &&
-  ego profile update &&
   cp /kits-versions/kits.yaml /kit-cache/ &&
   mkdir /layer
 

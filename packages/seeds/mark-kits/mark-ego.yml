@@ -1,0 +1,4 @@
+release: mark-xl
+meta_repo_url: https://github.com/macaroni-os/meta-repo
+profiles_base: funtoo
+python_profile: mark
