@@ -1,0 +1,23 @@
+name: anise-repeater
+version: 0.50.0
+category: app-admin
+annotations:
+  subsets:
+    rules:
+      devel:
+      - ^/usr/include/
+      portage:
+      - ^/var/db/pkg/
+description: Macaroni OS Anise Repositories Repeater Tool
+uri:
+- https://github.com/macaroni-os/anise
+license: GPL-3
+labels:
+  BDEPEND: virtual/pkgconfig
+  DEPEND: dev-lang/go
+  IUSE: systemd
+  emerge.packages: app-admin/anise-repeater
+  kit: mark-kit
+  original.package.name: app-admin/anise-repeater
+  original.package.slot: "0"
+  original.package.version: 0.50.0
