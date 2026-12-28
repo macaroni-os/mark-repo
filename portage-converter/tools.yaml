@@ -225,6 +225,8 @@ artefacts:
 
 - tree: packages/atoms/
   packages:
+    - app-admin/anise-repeater
+    - app-admin/anise-repeaters-loader
     - app-admin/gpu-configurator
     - dev-util/tar-formers
 
