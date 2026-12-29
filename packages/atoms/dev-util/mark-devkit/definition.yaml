@@ -6,9 +6,6 @@ use_flags:
 - ego-replacer
 conflicts:
 - name: ego
-  version: '>=0'
-  category: app-admin
-- name: ego
   version: <3.0.0
   category: app-admin
 provides:
